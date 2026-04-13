@@ -1,0 +1,10 @@
+=== Problem 1 Output ===
+Nodes at distance 2 from the root:
+4 5 8 
+
+=== Problem 2 Output ===
+Bitcoin rate in INR (Number): 6642805
+In words: Sixty Six Lakh Forty Two Thousand Eight Hundred and Five
+
+=== Problem 3 Output ===
+Output: 5, 3
